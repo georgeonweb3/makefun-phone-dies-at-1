@@ -20,7 +20,10 @@ breath.
 
 Format rules enforced before anything is written: exactly
 one line, at most 120 characters (house cap under the
-brief's one-line rule), UTF-8, not only whitespace. House
+brief's one-line rule), UTF-8, not only whitespace. A
+second, tighter breath gate at 110 characters keeps the
+line inside one spoken breath, which is the brief's own
+wording test. House
 gates around those: the line must stage the 1% moment, keep
 the eye-contact beat and the last-will turn, end on its
 single sentence ender, and stay clear of stock angles
